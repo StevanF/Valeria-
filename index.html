@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi felicidad: Valeria</title>
+<style>
+:root{--bg:#ddecff;--blue:#24558a;--mid:#497eae;--text:#315d85;--btn:#649bd0;--btn2:#3979b8}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(160deg,#eaf4ff,var(--bg));font-family:Georgia,serif;color:var(--text);display:grid;place-items:center;padding:22px}
+.card{width:min(100%,560px);min-height:610px;background:rgba(255,255,255,.48);border:1px solid rgba(73,126,174,.22);border-radius:28px;box-shadow:0 18px 55px rgba(36,85,138,.13);padding:32px 24px;display:flex;flex-direction:column;align-items:center;text-align:center}
+h1{font-size:clamp(1.65rem,6vw,2.1rem);color:var(--blue);margin:12px 0 22px}.name{font-size:1.45rem;font-style:italic;color:var(--mid);margin:0 0 18px}.flowers{font-family:Arial,sans-serif;font-size:clamp(2rem,8vw,2.8rem);letter-spacing:5px;margin:8px 0 22px}.message{font-size:clamp(1.05rem,4vw,1.25rem);line-height:1.65;white-space:pre-line;min-height:145px;display:grid;place-items:center;margin:0 0 20px;color:var(--text)}button{font-family:Georgia,serif;font-size:1rem;border:0;border-radius:14px;padding:15px 22px;color:#fff;background:var(--btn);cursor:pointer;box-shadow:0 7px 18px rgba(57,121,184,.22);transition:.2s}button:hover{background:var(--btn2);transform:translateY(-2px)}button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}.footer{font-size:1rem;font-style:italic;color:var(--mid);margin-top:auto;padding-top:34px}
+</style></head>
+<body><main class="card">
+<h1>🌷 Mi felicidad: Valeria 🌷</h1>
+<p class="name">Para Valeria 💙</p>
+<div class="flowers" aria-hidden="true">🌷 🌷 🌷 🌷 🌷</div>
+<p class="message" id="mensaje" aria-live="polite">Hay días que son dificiles,
+pero luego llega,
+un momento de tranquilidad
+y algo bonito que nos haga sonreír.</p>
+<button id="cambiar">Hermosa, unica y perfecta ✨</button>
+<p class="footer">Hecho para la mejor psicologa Valeria 💙</p>
+</main>
+<script>
+const textos=[
+`Eres como un jardín Valeria:
+en donde encuentro mi paz, tranquilidad y felicidad
+para que mi día cambien por completo. 🌷`,
+`Los días buenos y malos existen,
+pero tu siempre sales adelante como una gran mujer,
+sonriendo y haciendo todo perfecto. ☁️`,
+`Porque con una sonrisa en tu carita,
+porque con un brillo en tus ojitos,
+logras cautivarme de la forma mas bonita. 💙`,
+`Eres la mejor en todo
+de pies a cabeza,
+por dentro y por fuera,
+y yo, completamente enamorado de ti. 🦋`,
+`Desde este medio me rindo ante ti,
+Fabian te extraña cada minuto, segundo y dia,
+pero vives en mi corazon y en mi mente, te quiero mucho. 🌷`
+];
+document.getElementById('cambiar').addEventListener('click',()=>{
+ const actual=document.getElementById('mensaje').textContent;
+ let opciones=textos.filter(t=>t!==actual); if(!opciones.length) opciones=textos;
+ document.getElementById('mensaje').textContent=opciones[Math.floor(Math.random()*opciones.length)];
+});
+</script></body></html>
