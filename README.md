@@ -1,2 +1,0 @@
-# Valeria-
-La mejor Psicologa
